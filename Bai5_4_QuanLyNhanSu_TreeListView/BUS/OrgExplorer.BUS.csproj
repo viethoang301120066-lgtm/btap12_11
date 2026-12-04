@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>OrgExplorer.BUS</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DAL\OrgExplorer.DAL.csproj" />
+    <ProjectReference Include="..\DTO\OrgExplorer.DTO.csproj" />
+  </ItemGroup>
+
+</Project>

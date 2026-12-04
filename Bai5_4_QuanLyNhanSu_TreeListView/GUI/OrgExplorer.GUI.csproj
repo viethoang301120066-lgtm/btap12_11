@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>OrgExplorer.GUI</RootNamespace>
+    <AssemblyName>OrgExplorer.GUI</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BUS\OrgExplorer.BUS.csproj" />
+    <ProjectReference Include="..\DTO\OrgExplorer.DTO.csproj" />
+  </ItemGroup>
+
+</Project>
